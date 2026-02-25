@@ -1,167 +1,113 @@
-🧠 MNIST Digit Classifier – Neural Network from Scratch (NumPy)
+<h1 align="center">🗡️ Ayush 🗡️</h1>
 
-A fully connected neural network implemented from scratch using NumPy to classify handwritten digits (0–9) from the MNIST dataset.
+<h3 align="center">
+From Weakness to Awakening • Clearing Dungeons with Code
+</h3>
 
-This project demonstrates a complete deep learning pipeline including:
+---
 
-Data preprocessing
+## 🖤 The Awakening
 
-Forward propagation
+> *“If I don’t fight, I won’t survive.”* — **Sung Jin-Woo**
 
-Backpropagation
+I’m **Ayush**, an engineering student focused on building skills through  
+**consistent practice, real projects, and problem solving**.
 
-Gradient descent optimization
+Like Jin-Woo, I believe in:
+- starting from fundamentals  
+- improving step by step  
+- learning by building and contributing  
+- growing stronger with every challenge  
 
-Prediction & visualization
+No shortcuts.  
+Only progress.
 
-No deep learning frameworks (TensorFlow, PyTorch, etc.) were used.
+---
 
-📌 Features
+## ⚔️ Hunter Profile
 
-Two-layer neural network (1 hidden layer)
+- 🎓 **Engineering Student**
+- 💻 Strong in **C / C++ / Competitive Programming**
+- 🧠 Exploring **Hardware, Blockchain & App Development**
+- 🏆 Game Development (**Unreal Engine 5**)
+- 🌍 Interested in **technical/social entrepreneurship and real-world problem solving**
 
-ReLU activation
+---
 
-Softmax output layer
+## 🗡️ Shadow Arsenal (Actual Tech Stack)
 
-Cross-entropy loss (via softmax derivative simplification)
+### Languages
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=c,cpp,python,js&theme=dark" />
+</p>
 
-Manual backpropagation
+### Tools & Systems
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,unreal&theme=dark" />
+</p>
 
-Gradient descent training
+### Web, Mobile & Hardware
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=html,css,react,arduino&theme=dark" />
+</p>
 
-Accuracy tracking during training
+---
 
-Image visualization for predictions
+## 🧩 Active Dungeons (My GitHub Projects)
 
-🏗 Model Architecture
-Input Layer      → 784 neurons (28×28 pixels)
-Hidden Layer     → 10 neurons (ReLU)
-Output Layer     → 10 neurons (Softmax)
-Forward Propagation
+| Project | Description | Tech |
+|------|------------|------|
+| **Image-to-Number-NN** | A two-layer neural network built entirely from scratch to classify handwritten digits (88.2% accuracy) | Python, NumPy, Pandas |
+| **Bio-Vote** | Hackathon project: A secure voting system utilizing decentralized tech and biometric verification | C++, ESP32, Fingerprint Sensor, Blockchain |
+| **HawkLink Tactical System** | Hackathon project featuring advanced system flow and tactical data linking | C++, System Design |
+| **Competitive Programming** | Consistent practice, tournament participation (e.g., Code-IT), and algorithmic problem-solving | C++, STL |
 
-Z1 = W1·X + b1
+---
 
-A1 = ReLU(Z1)
+## 🧠 Core Philosophy
 
-Z2 = W2·A1 + b2
+- 🔗 **Building from Scratch** Gaining experience by:
+  - avoiding high-level abstractions when learning fundamentals (like building Neural Networks with pure math)  
+  - integrating hardware with software (ESP32 to Blockchain)  
+  - bridging the gap between web development and raw algorithm optimization  
 
-A2 = Softmax(Z2)
+---
 
-📂 Dataset
+## 📊 Power Level
 
-CSV format (train.csv)
+<p align="center">
+  <img src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=YOUR-GITHUB-USERNAME&layout=compact&theme=tokyonight&hide_border=true" width="65%" alt="Top Langs" />
+</p>
 
-First column: Label (0–9)
+<p align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=YOUR-GITHUB-USERNAME&theme=tokyonight"  width="65%" />
+</p>
 
-Remaining 784 columns: Pixel values (flattened 28×28 image)
+---
 
-Pixel values are normalized:
+## 🌌 Current Training Arc
 
-X = X / 255
+- 📘 Practicing **Competitive Programming & Data Structures**
+- ⚙️ Building **Game environments in Unreal Engine 5**
+- 🧠 Strengthening **Blockchain logic and full-stack app development**
+- 🚀 Exploring **Entrepreneurship & startup ecosystems**
 
-Dataset split:
+---
 
-1,000 samples → Development set
+<p align="center">
+  <b>“The weakest hunter became the strongest.”</b><br/>
+  I’m still leveling.
+</p>
 
-Remaining samples → Training set
-
-⚙️ Training Configuration
-Parameter	Value
-Learning Rate	0.10
-Iterations	1000
-Hidden Neurons	10
-Optimization	Gradient Descent
-Training Accuracy Progress
-Iteration	Accuracy
-0	~12%
-100	~64%
-500	~84%
-1000	~88%
-
-Final Training Accuracy: ~88%
-
-🧮 Mathematical Components
-ReLU
-ReLU(z) = max(0, z)
-Softmax (Numerically Stable)
-Softmax(z) = exp(z - max(z)) / Σ exp(z - max(z))
-One-Hot Encoding
-
-Used to convert labels into vector form for loss computation.
-
-🚀 How to Run
-1️⃣ Install Dependencies
-pip install numpy pandas matplotlib
-2️⃣ Place Dataset
-
-Update the dataset path in the notebook:
-
-data = pd.read_csv("path_to_train.csv")
-3️⃣ Train the Model
-w1, b1, w2, b2 = gradient_descent(x_train, y_train, 0.10, 1000)
-4️⃣ Test Prediction
-test_prediction(index, w1, b1, w2, b2)
-
-This will:
-
-Print prediction
-
-Print actual label
-
-Display the digit image
-
-📊 Example Output
-Prediction: [5]
-Label: 5
-📁 Project Structure
-├── train.csv
-├── neural_network.ipynb
-└── README.md
-🎯 Learning Objectives
-
-This project demonstrates:
-
-Matrix-based neural network implementation
-
-Manual gradient derivation
-
-Backpropagation from scratch
-
-Softmax numerical stabilization
-
-One-hot encoding
-
-Full training loop implementation
-
-🔮 Possible Improvements
-
-Add validation accuracy tracking
-
-Implement mini-batch gradient descent
-
-Add cost function visualization
-
-Add model saving/loading
-
-Increase hidden layer size
-
-Add multiple hidden layers
-
-Implement regularization (L2 / Dropout)
-
-📌 Why This Project Matters
-
-This project builds a neural network entirely using NumPy, helping understand:
-
-What deep learning frameworks do internally
-
-How gradients flow through a network
-
-How optimization works mathematically
-
-It is ideal for students learning machine learning fundamentals.
-
-👨‍💻 Author
-
-Built for educational purposes to deeply understand neural network mechanics without external ML libraries
+---
+
+## 🔗 Enter the Gate
+
+<p align="center">
+  <a href="https://www.linkedin.com">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin" />
+  </a>
+  <a href="mailto:yourmail@gmail.com">
+    <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
+  </a>
+</p>
