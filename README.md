@@ -1,4 +1,4 @@
-<h1 align="center">🗡️ Ayush 🗡️</h1>
+<h1 align="center">🗡️ Ujwal Khada 🗡️</h1>
 
 <h3 align="center">
 From Weakness to Awakening • Clearing Dungeons with Code
@@ -10,7 +10,7 @@ From Weakness to Awakening • Clearing Dungeons with Code
 
 > *“If I don’t fight, I won’t survive.”* — **Sung Jin-Woo**
 
-I’m **Ayush**, an engineering student focused on building skills through  
+I’m **Ujwal**, an engineering student focused on building skills through  
 **consistent practice, real projects, and problem solving**.
 
 Like Jin-Woo, I believe in:
@@ -30,7 +30,7 @@ Only progress.
 - 💻 Strong in **C / C++ / Competitive Programming**
 - 🧠 Exploring **Hardware, Blockchain & App Development**
 - 🏆 Game Development (**Unreal Engine 5**)
-- 🌍 Interested in **technical/social entrepreneurship and real-world problem solving**
+- 🌍 Interested in **artificial intelegence/machine learning**
 
 ---
 
@@ -48,7 +48,7 @@ Only progress.
 
 ### Web, Mobile & Hardware
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=html,css,react,arduino&theme=dark" />
+  <img src="https://skillicons.dev/icons?i=html,css,react&theme=dark" />
 </p>
 
 ---
@@ -76,11 +76,11 @@ Only progress.
 ## 📊 Power Level
 
 <p align="center">
-  <img src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=YOUR-GITHUB-USERNAME&layout=compact&theme=tokyonight&hide_border=true" width="65%" alt="Top Langs" />
+  <img src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=kiu-art&layout=compact&theme=tokyonight&hide_border=true" width="65%" alt="Top Langs" />
 </p>
 
 <p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=YOUR-GITHUB-USERNAME&theme=tokyonight"  width="65%" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=kiu-art&theme=tokyonight"  width="65%" />
 </p>
 
 ---
@@ -107,7 +107,7 @@ Only progress.
   <a href="https://www.linkedin.com">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin" />
   </a>
-  <a href="mailto:yourmail@gmail.com">
+  <a href="mailto:ujwalkhada009@gmail.com">
     <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
   </a>
 </p>
